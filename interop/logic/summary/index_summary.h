@@ -15,7 +15,7 @@
 namespace illumina { namespace interop { namespace logic { namespace summary
 {
 
-    /** Summarize a collection index metrics for a specific lane
+    /** Summarize a collection of index metrics for a specific lane
      *
      * @param metrics source run metrics
      * @param lane lane number
@@ -25,7 +25,7 @@ namespace illumina { namespace interop { namespace logic { namespace summary
                                         const size_t lane,
                                         model::summary::index_lane_summary &summary)
                                         INTEROP_THROW_SPEC((model::index_out_of_bounds_exception));
-    /** Summarize a collection index metrics
+    /** Summarize a collection of index metrics
      *
      * @ingroup summary_logic
      * @param index_metrics source collection of index metrics

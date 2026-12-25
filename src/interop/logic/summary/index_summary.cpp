@@ -13,7 +13,7 @@
 
 namespace illumina { namespace interop { namespace logic { namespace summary {
 
-    /** Summarize a index metrics for a specific lane
+    /** Summarize index metrics for a specific lane
      *
      * @param index_metrics set of index metrics
      * @param tile_metrics source collection of tile metrics
@@ -103,7 +103,7 @@ namespace illumina { namespace interop { namespace logic { namespace summary {
                     max_fraction_mapped,
                     std_fraction_mapped/avg_fraction_mapped);
     }
-    /** Summarize a collection index metrics for a specific lane
+    /** Summarize a collection of index metrics for a specific lane
      *
      * @param metrics source run metrics
      * @param lane lane number
@@ -119,7 +119,7 @@ namespace illumina { namespace interop { namespace logic { namespace summary {
                                 lane,
                                 summary);
     }
-    /** Summarize a collection index metrics
+    /** Summarize a collection of index metrics
      *
      * @ingroup summary_logic
      * @param index_metrics source collection of index metrics

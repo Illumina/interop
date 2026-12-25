@@ -325,9 +325,9 @@ namespace illumina { namespace interop { namespace model { namespace metric_base
 
         /** Swath number
          *
-         * Calculates the surface of the tile from the tile id.
+         * Calculates the swath of the tile from the tile id.
          *
-         * @return surface of the tile.
+         * @return swath of the tile.
          */
         uint_t swath(const illumina::interop::constants::tile_naming_method method) const
         {

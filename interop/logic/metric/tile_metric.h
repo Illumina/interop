@@ -98,9 +98,9 @@ namespace illumina { namespace interop { namespace logic { namespace metric
     }
     /** Swath number
      *
-     * Calculates the surface of the tile from the tile id.
+     * Calculates the swath of the tile from the tile id.
      *
-     * @return surface of the tile.
+     * @return swath of the tile.
      */
     inline ::uint32_t swath(const ::uint32_t tile_id, const constants::tile_naming_method method)
     {

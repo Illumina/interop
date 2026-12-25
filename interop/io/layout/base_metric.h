@@ -145,7 +145,7 @@ namespace illumina { namespace interop { namespace io { namespace layout
         typedef typename base_metric<T>::lane_t lane_t;
         /** Tile integral type */
         typedef typename base_metric<T>::tile_t tile_t;
-        /** Cycle intergral type */
+        /** Cycle integral type */
         typedef ::uint16_t cycle_t;
         /** Define base type */
         typedef constants::base_cycle_t base_t;
